@@ -49,7 +49,6 @@ Sem configurar nada: o deploy de **produção** da Vercel sai em produção, e o
 | 9 | Resposta sobre atender pelo seguro | `FAQ` | Davison |
 | 10 | A foto do balcão é do site atual: a loja ainda está assim? | `FOTOS_LOJA` | Davison |
 | 11 | Fotos reais: fachada, sala de espera, estacionamento, conserto de máquina de vidro | `public/img/` e `FOTOS_LOJA` | Pedidas na pré-estratégia |
-| 12 | Avaliações reais do Google (3) e, quando estiver boa, a nota da ficha | `AVALIACOES` e `NOTA_GOOGLE` | Ficha do Google |
 | 13 | CNPJ e razão social (opcional) | `CNPJ` | Davison |
 | 14 | Login do Registro.br para apontar o domínio | Publicação | Pergunta 10 |
 
@@ -120,7 +119,7 @@ O site não tem nenhuma tag no código. Tudo entra pelo **GTM**: cadastrar `NEXT
 |---|---|
 | `clique_whatsapp` | `servico`, `posicao` (cabecalho, topo, maquina_de_vidro, checkup, ofertas, mecanica, onde_fica, monte_orcamento, barra_fixa, botao_flutuante, rodape), `servico_chegada` |
 | `clique_ligacao` | `posicao`, `servico_chegada` |
-| `clique_mapa` | `destino` (como_chegar, mapa_na_pagina, ver_avaliacoes) |
+| `clique_mapa` | `destino` (como_chegar, mapa_na_pagina) |
 
 O texto digitado no "Monte sua mensagem" (carro e placa) vai só para a mensagem do WhatsApp; nunca para o rastreamento. Cada botão abre o WhatsApp com uma frase própria ("Vim pelo site e quero..."), diferente das mensagens dos anúncios que hoje vão direto ao WhatsApp.
 
@@ -146,6 +145,8 @@ A URL antiga `/aviso-legal` redireciona para `/privacidade` (em `next.config.ts`
 
 - **Título do topo:** "Seu carro resolvido hoje: vidro, acessórios e mecânica.", escolhido pelo time. O "hoje" promete serviço no mesmo dia: confirmar com a loja que isso vale para a maioria dos serviços.
 - **Foto do topo:** fachada enviada pela Lagos, usada inteira por decisão do time, com a marca d'água do Gemini removida. Atenção: a imagem tem sinais de edição por IA, e as placas mostram telefones que não são o da loja (3334-3160, 3326-3470 e 2307-3662). O Davison pode estranhar na aprovação; se pedir, trocar por uma foto real tirada com o celular. A foto do balcão foi para a seção da loja.
+
+- **Avaliações:** 5 avaliações reais copiadas da ficha do Google em 01/12/2026, com o texto sem edição e o nome abreviado. Por decisão do time, sem estrelas, nota ou link para o Google. A foto da roda é a que a cliente anexou à própria avaliação. Ficaram de fora: uma com crítica no meio, uma toda em caixa alta, uma de outra empresa com texto cortado, uma sem texto e a de 1 estrela. O Google só mostra 5 avaliações por ordenação para quem não está logado; para escolher entre todas, abrir a ficha logado.
 
 ## Visual
 

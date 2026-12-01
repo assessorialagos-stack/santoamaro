@@ -1,34 +1,76 @@
-import { Star } from "lucide-react";
-import { AVALIACOES } from "@/app/lib/conteudo";
-import { MAPA_FICHA } from "@/app/lib/contact";
+import Image from "next/image";
+import { AVALIACOES, type Avaliacao } from "@/app/lib/conteudo";
+import { cn } from "@/app/lib/cn";
 import { Cabeca } from "./ui/Secao";
-import { botao } from "./ui/Botoes";
+import { Reveal } from "./ui/Reveal";
 
-/** Avaliações reais do Google. Sem avaliações cadastradas, a seção não aparece. */
+/**
+ * Avaliações reais de clientes, com o texto como foi escrito.
+ * Sem estrelas, sem nota e sem link para o Google (decisão do time).
+ * Sem avaliações cadastradas, a seção não aparece.
+ */
 export function Avaliacoes() {
   if (AVALIACOES.length === 0) return null;
+
+  const destaque = AVALIACOES.find((a) => a.foto);
+  const demais = AVALIACOES.filter((a) => a !== destaque);
 
   return (
     <section id="avaliacoes" aria-labelledby="t-avaliacoes" className="bg-surface">
       <div className="mx-auto max-w-6xl px-5 py-20 md:px-8 md:py-28">
-        <Cabeca id="t-avaliacoes" rotulo="Avaliações no Google" titulo="O que dizem os clientes." />
-        <div className="mt-10 grid gap-4 md:grid-cols-3">
-          {AVALIACOES.map((a) => (
-            <figure key={a.nome + a.texto.slice(0, 12)} className="rounded-[24px] border border-border bg-white p-7">
-              <span className="flex gap-0.5 text-amarelo" aria-label={`${a.estrelas} de 5 estrelas`}>
-                {Array.from({ length: a.estrelas }, (_, i) => (
-                  <Star key={i} className="h-4 w-4 fill-current" aria-hidden="true" />
-                ))}
-              </span>
-              <blockquote className="mt-4 leading-relaxed text-foreground">{a.texto}</blockquote>
-              <figcaption className="mt-5 text-sm font-semibold text-ink">{a.nome}</figcaption>
-            </figure>
-          ))}
+        <Cabeca id="t-avaliacoes" rotulo="Avaliações" titulo="O que dizem os clientes." />
+
+        <div className={cn("mt-10 grid gap-4 md:mt-12", destaque && "lg:grid-cols-[0.9fr_1.1fr]")}>
+          {destaque?.foto && (
+            <Reveal className="h-full">
+              <div className="flex h-full flex-col overflow-hidden rounded-[24px] border border-border bg-white">
+                <Image
+                  src={destaque.foto.src}
+                  alt={destaque.foto.alt}
+                  width={destaque.foto.largura}
+                  height={destaque.foto.altura}
+                  sizes="(min-width: 1024px) 480px, 100vw"
+                  className="aspect-[4/3] w-full object-cover"
+                />
+                <Depoimento avaliacao={destaque} className="flex-1" />
+              </div>
+            </Reveal>
+          )}
+
+          <div className="grid gap-4 sm:grid-cols-2">
+            {demais.map((a, i) => (
+              <Reveal key={a.nome} delay={i * 0.05} className={cn("h-full", a.texto.length > 100 && "sm:col-span-2")}>
+                <div className="h-full rounded-[24px] border border-border bg-white">
+                  <Depoimento avaliacao={a} />
+                </div>
+              </Reveal>
+            ))}
+          </div>
         </div>
-        <a href={MAPA_FICHA} target="_blank" rel="noopener noreferrer" data-mapa="ver_avaliacoes" className={botao("secundario", "mt-8")}>
-          Ver todas no Google
-        </a>
       </div>
     </section>
+  );
+}
+
+function Depoimento({ avaliacao, className }: { avaliacao: Avaliacao; className?: string }) {
+  const curta = avaliacao.texto.length < 60;
+  return (
+    <figure className={cn("flex h-full flex-col justify-between gap-6 p-6 sm:p-7", className)}>
+      <blockquote
+        className={cn(
+          "leading-relaxed text-foreground",
+          curta ? "font-heading text-2xl font-semibold leading-snug tracking-[-0.02em] text-ink" : "text-[1.0625rem]"
+        )}
+      >
+        <span className="mr-0.5 font-heading text-amarelo" aria-hidden="true">
+          “
+        </span>
+        {avaliacao.texto}
+        <span className="ml-0.5 font-heading text-amarelo" aria-hidden="true">
+          ”
+        </span>
+      </blockquote>
+      <figcaption className="text-sm font-medium text-muted">{avaliacao.nome}</figcaption>
+    </figure>
   );
 }

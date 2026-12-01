@@ -164,12 +164,40 @@ export const FOTOS_LOJA = [
 // Aparecem só na revisão, como espaço reservado.
 export const FOTOS_FALTANDO = ["Sala de espera", "Estacionamento", "Conserto de máquina de vidro"];
 
-// ── Avaliações do Google ────────────────────────────────────────────────────
-// Copiar avaliações REAIS da ficha do Google, sem editar o texto. Enquanto a
-// lista estiver vazia, a seção não aparece na versão publicada.
-export const AVALIACOES: { nome: string; texto: string; estrelas: number }[] = [];
-// Nota da ficha. Mostrar só quando estiver boa. Ex.: { nota: "4,8", total: 120 }
-export const NOTA_GOOGLE: { nota: string; total: number } | null = null;
+// ── Avaliações de clientes ──────────────────────────────────────────────────
+// Textos copiados da ficha do Google em 01/12/2026, SEM EDITAR (inclusive os
+// pequenos erros de digitação). Nome abreviado: primeiro nome e inicial.
+// Decisão do time: não mostrar estrelas, nota nem link para o Google.
+// A primeira com foto vira o destaque da seção.
+export type Avaliacao = {
+  nome: string;
+  texto: string;
+  foto?: { src: string; largura: number; altura: number; alt: string };
+};
+export const AVALIACOES: Avaliacao[] = [
+  {
+    nome: "Edna P.",
+    texto:
+      "Atendimento de excelência, serviço de primeira, muito bem feito na troca de pneu e reparo da roda. Sobre preço não sei dizer , foi feito pelo seguro.Parabéns pra equipe",
+    foto: {
+      src: "/img/avaliacao-roda.jpg",
+      largura: 900,
+      altura: 675,
+      alt: "Roda reparada e pneu novo, foto enviada pela cliente junto com a avaliação",
+    },
+  },
+  {
+    nome: "Juliana A.",
+    texto:
+      "Posso afirmar que tive uma ótima experiência com a Oficina Santo Amaro! Desde o primeiro contato, fui muito bem atendida. Destaco especialmente a agilidade no atendimento, a rapidez nos retornos e a eficiência na prestação dos serviços. É muito bom encontrar uma oficina que transmite confiança, comprometimento e respeito pelo cliente. Recomendo de olhos fechados!",
+  },
+  {
+    nome: "Junior",
+    texto: "Pessoal compromissado, serviço nota 10, super recomendo de olhos fechados, qualidade nos serviços e ótimo atendimento.",
+  },
+  { nome: "Marlon B.", texto: "Rápidos e eficientes" },
+  { nome: "Guilherme V.", texto: "Muito bom o atendimento" },
+];
 
 // ── Rodapé ──────────────────────────────────────────────────────────────────
 // Ex.: "00.000.000/0001-00 · Razão Social Ltda". Opcional.
