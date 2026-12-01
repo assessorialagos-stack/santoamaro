@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { Star } from "lucide-react";
 import { AVALIACOES, type Avaliacao } from "@/app/lib/conteudo";
 import { cn } from "@/app/lib/cn";
 import { Cabeca } from "./ui/Secao";
@@ -6,7 +7,7 @@ import { Reveal } from "./ui/Reveal";
 
 /**
  * Avaliações reais de clientes, com o texto como foi escrito.
- * Sem estrelas, sem nota e sem link para o Google (decisão do time).
+ * Foto de perfil, nome, mês e estrelas como no Google, sem link para a ficha.
  * Sem avaliações cadastradas, a seção não aparece.
  */
 export function Avaliacoes() {
@@ -55,22 +56,33 @@ export function Avaliacoes() {
 function Depoimento({ avaliacao, className }: { avaliacao: Avaliacao; className?: string }) {
   const curta = avaliacao.texto.length < 60;
   return (
-    <figure className={cn("flex h-full flex-col justify-between gap-6 p-6 sm:p-7", className)}>
+    <figure className={cn("flex h-full flex-col gap-4 p-6 sm:p-7", className)}>
+      <figcaption className="flex items-center gap-3">
+        {avaliacao.avatar ? (
+          <Image src={avaliacao.avatar} alt="" width={40} height={40} className="h-10 w-10 rounded-full object-cover" />
+        ) : (
+          <span className="grid h-10 w-10 place-items-center rounded-full bg-azul text-sm font-semibold text-white" aria-hidden="true">
+            {avaliacao.nome.charAt(0)}
+          </span>
+        )}
+        <span className="leading-tight">
+          <span className="block text-sm font-semibold text-ink">{avaliacao.nome}</span>
+          <span className="block text-xs text-muted">{avaliacao.data}</span>
+        </span>
+      </figcaption>
+      <span className="flex gap-0.5 text-amarelo" role="img" aria-label={`${avaliacao.estrelas} de 5 estrelas`}>
+        {Array.from({ length: avaliacao.estrelas }, (_, i) => (
+          <Star key={i} className="h-4 w-4 fill-current" aria-hidden="true" />
+        ))}
+      </span>
       <blockquote
         className={cn(
           "leading-relaxed text-foreground",
           curta ? "font-heading text-2xl font-semibold leading-snug tracking-[-0.02em] text-ink" : "text-[1.0625rem]"
         )}
       >
-        <span className="mr-0.5 font-heading text-amarelo" aria-hidden="true">
-          “
-        </span>
         {avaliacao.texto}
-        <span className="ml-0.5 font-heading text-amarelo" aria-hidden="true">
-          ”
-        </span>
       </blockquote>
-      <figcaption className="text-sm font-medium text-muted">{avaliacao.nome}</figcaption>
     </figure>
   );
 }

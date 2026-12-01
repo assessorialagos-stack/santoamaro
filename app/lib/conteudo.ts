@@ -167,16 +167,22 @@ export const FOTOS_FALTANDO = ["Sala de espera", "Estacionamento", "Conserto de 
 // ── Avaliações de clientes ──────────────────────────────────────────────────
 // Textos copiados da ficha do Google em 01/12/2026, SEM EDITAR (inclusive os
 // pequenos erros de digitação). Nome abreviado: primeiro nome e inicial.
-// Decisão do time: não mostrar estrelas, nota nem link para o Google.
+// Mostra foto de perfil, estrelas e mês da avaliação, como no Google (sem link para a ficha).
 // A primeira com foto vira o destaque da seção.
 export type Avaliacao = {
   nome: string;
   texto: string;
+  estrelas: number;
+  data: string;
+  avatar?: string;
   foto?: { src: string; largura: number; altura: number; alt: string };
 };
 export const AVALIACOES: Avaliacao[] = [
   {
     nome: "Edna P.",
+    estrelas: 5,
+    data: "nov. de 2026",
+    avatar: "/img/cliente-edna.jpg",
     texto:
       "Atendimento de excelência, serviço de primeira, muito bem feito na troca de pneu e reparo da roda. Sobre preço não sei dizer , foi feito pelo seguro.Parabéns pra equipe",
     foto: {
@@ -188,15 +194,20 @@ export const AVALIACOES: Avaliacao[] = [
   },
   {
     nome: "Juliana A.",
+    estrelas: 5,
+    data: "nov. de 2026",
+    avatar: "/img/cliente-juliana.jpg",
     texto:
       "Posso afirmar que tive uma ótima experiência com a Oficina Santo Amaro! Desde o primeiro contato, fui muito bem atendida. Destaco especialmente a agilidade no atendimento, a rapidez nos retornos e a eficiência na prestação dos serviços. É muito bom encontrar uma oficina que transmite confiança, comprometimento e respeito pelo cliente. Recomendo de olhos fechados!",
   },
   {
     nome: "Junior",
+    estrelas: 5,
+    data: "nov. de 2026",
     texto: "Pessoal compromissado, serviço nota 10, super recomendo de olhos fechados, qualidade nos serviços e ótimo atendimento.",
   },
-  { nome: "Marlon B.", texto: "Rápidos e eficientes" },
-  { nome: "Guilherme V.", texto: "Muito bom o atendimento" },
+  { nome: "Marlon B.", estrelas: 5, data: "nov. de 2026", avatar: "/img/cliente-marlon.jpg", texto: "Rápidos e eficientes" },
+  { nome: "Guilherme V.", estrelas: 5, data: "nov. de 2026", avatar: "/img/cliente-guilherme.jpg", texto: "Muito bom o atendimento" },
 ];
 
 // ── Rodapé ──────────────────────────────────────────────────────────────────
