@@ -138,6 +138,16 @@ export const PAGAMENTO = {
   pendente: "10x sem juros vale também para as ofertas?" as string | null,
 };
 
+// ── Fachada (topo da página) ────────────────────────────────────────────────
+// Imagem enviada pela Lagos em 01/12/2026 (marca d'água removida). Decisão do
+// time: usar inteira. Atenção: as placas mostram telefones que não são o da loja.
+export const FOTO_FACHADA = {
+  src: "/img/fachada.jpg",
+  largura: 2400,
+  altura: 1146,
+  alt: "Fachada da Santo Amaro, com o letreiro e o estacionamento na frente",
+};
+
 // ── Fotos reais da loja ─────────────────────────────────────────────────────
 // Só foto real: nada de banco de imagem ou arte de IA. Colocar o arquivo em
 // public/img/ e acrescentar aqui.
@@ -152,7 +162,7 @@ export const FOTOS_LOJA = [
   },
 ];
 // Aparecem só na revisão, como espaço reservado.
-export const FOTOS_FALTANDO = ["Fachada", "Sala de espera", "Estacionamento", "Conserto de máquina de vidro"];
+export const FOTOS_FALTANDO = ["Sala de espera", "Estacionamento", "Conserto de máquina de vidro"];
 
 // ── Avaliações do Google ────────────────────────────────────────────────────
 // Copiar avaliações REAIS da ficha do Google, sem editar o texto. Enquanto a

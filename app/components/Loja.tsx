@@ -19,18 +19,38 @@ export function Loja() {
     { forte: "Até 10x", texto: "sem juros no cartão. Pix e débito também", pendente: PAGAMENTO.pendente },
     { forte: "Orçamento", texto: "sem compromisso, aprovado antes do serviço" },
   ];
-  const outrasFotos = FOTOS_LOJA.slice(1);
+  const [balcao, ...outrasFotos] = FOTOS_LOJA;
 
   return (
     <section id="estrutura" aria-labelledby="t-estrutura">
       <div className="mx-auto max-w-6xl px-5 py-20 md:px-8 md:py-28">
         <div className="grid gap-10 lg:grid-cols-[0.85fr_1.15fr] lg:gap-16">
-          <Cabeca
-            id="t-estrutura"
-            rotulo="A loja"
-            titulo="Estrutura para resolver e para você esperar com conforto."
-            texto="Vidro, mecânica e acessórios no mesmo endereço. Sem surpresa no preço: você sabe o valor e aprova antes."
-          />
+          <div>
+            <Cabeca
+              id="t-estrutura"
+              rotulo="A loja"
+              titulo="Estrutura para resolver e para você esperar com conforto."
+              texto="Vidro, mecânica e acessórios no mesmo endereço. Sem surpresa no preço: você sabe o valor e aprova antes."
+            />
+            {balcao && (
+              <figure className="mt-8">
+                <div className="overflow-hidden rounded-[24px] border border-border bg-surface">
+                  <Image
+                    src={balcao.src}
+                    alt={balcao.alt}
+                    width={balcao.largura}
+                    height={balcao.altura}
+                    sizes="(min-width: 1024px) 440px, 100vw"
+                    className="aspect-[16/10] w-full object-cover"
+                  />
+                </div>
+                <figcaption className="mt-3 text-sm text-muted">
+                  {balcao.legenda}
+                  {balcao.pendente && <Pendente>{balcao.pendente}</Pendente>}
+                </figcaption>
+              </figure>
+            )}
+          </div>
           <Reveal>
             <dl className="grid grid-cols-2 gap-px overflow-hidden rounded-[24px] border border-border bg-border">
               {fatos.map((f) => (

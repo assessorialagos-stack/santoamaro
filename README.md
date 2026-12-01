@@ -142,6 +142,11 @@ Conferir antes de configurar:
 
 A URL antiga `/aviso-legal` redireciona para `/privacidade` (em `next.config.ts`).
 
+## Decisões de 01/12/2026 (tarde)
+
+- **Título do topo:** "Seu carro resolvido hoje: vidro, acessórios e mecânica.", escolhido pelo time. O "hoje" promete serviço no mesmo dia: confirmar com a loja que isso vale para a maioria dos serviços.
+- **Foto do topo:** fachada enviada pela Lagos, usada inteira por decisão do time, com a marca d'água do Gemini removida. Atenção: a imagem tem sinais de edição por IA, e as placas mostram telefones que não são o da loja (3334-3160, 3326-3470 e 2307-3662). O Davison pode estranhar na aprovação; se pedir, trocar por uma foto real tirada com o celular. A foto do balcão foi para a seção da loja.
+
 ## Visual
 
 Mesma linha dos sites da Lagos: fundo claro, muito espaço, títulos em Inter Tight, botões em azul-marinho quase preto (a tinta do logo) e o amarelo do logo só como marca-texto. Serviços e ofertas aparecem em lista, como uma tabela de preços de oficina, em vez de cards com ícone. Única ilustração: a porta com o vidro subindo e descendo, desenhada em traço (sem banco de imagem nem IA).
