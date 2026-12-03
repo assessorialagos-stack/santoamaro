@@ -23,7 +23,7 @@ export function Loja() {
 
   return (
     <section id="estrutura" aria-labelledby="t-estrutura">
-      <div className="mx-auto max-w-6xl px-5 py-20 md:px-8 md:py-28">
+      <div className="mx-auto max-w-6xl px-5 py-14 md:px-8 md:py-20">
         <div className="grid gap-10 lg:grid-cols-[0.85fr_1.15fr] lg:gap-16">
           <div>
             <Cabeca
@@ -55,8 +55,8 @@ export function Loja() {
             <dl className="grid grid-cols-2 gap-px overflow-hidden rounded-[24px] border border-border bg-border">
               {fatos.map((f) => (
                 <div key={f.forte} className="bg-white p-5 sm:p-7">
-                  <dt className="font-heading text-[1.6rem] font-bold leading-tight tracking-[-0.035em] text-ink sm:text-3xl">{f.forte}</dt>
-                  <dd className="mt-1.5 text-sm leading-snug text-muted sm:text-[0.95rem]">
+                  <dt className="font-heading text-lg font-bold leading-tight tracking-[-0.025em] text-ink sm:text-xl">{f.forte}</dt>
+                  <dd className="mt-1.5 text-sm leading-snug text-muted sm:text-[0.875rem]">
                     {f.texto}
                     {f.pendente && <Pendente>{f.pendente}</Pendente>}
                   </dd>

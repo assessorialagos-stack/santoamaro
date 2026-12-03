@@ -20,7 +20,7 @@ export function Promocoes() {
 
   return (
     <section id="ofertas" aria-labelledby="t-ofertas">
-      <div className="mx-auto max-w-6xl px-5 py-20 md:px-8 md:py-28">
+      <div className="mx-auto max-w-6xl px-5 py-14 md:px-8 md:py-20">
         <Cabeca
           id="t-ofertas"
           rotulo="Fim de ano"
@@ -39,11 +39,11 @@ export function Promocoes() {
               <li id="checkup" className="bg-amarelo-soft/70">
                 <WhatsAppLink servico="checkup" posicao="checkup" className={linha}>
                   <span>
-                    <span className="block text-lg font-semibold tracking-[-0.02em] text-ink">
+                    <span className="block text-base font-semibold tracking-[-0.02em] text-ink">
                       Check-up gratuito antes de viajar
                       {CHECKUP.pendente && <Pendente>{CHECKUP.pendente}</Pendente>}
                     </span>
-                    <span className="texto-justificado mt-1 block text-[0.95rem] leading-relaxed text-muted">
+                    <span className="texto-justificado mt-1 block text-[0.875rem] leading-relaxed text-muted">
                       Verificamos {CHECKUP.itens.join(", ").toLowerCase().replace(/, ([^,]*)$/, " e $1")}. O resultado chega no seu
                       WhatsApp, com foto e orçamento, e você só paga o que aprovar. Agendamento pelo WhatsApp.
                     </span>
@@ -57,11 +57,11 @@ export function Promocoes() {
                 <li key={o.id} id={o.id}>
                   <WhatsAppLink servico={o.servico} posicao="ofertas" className={linha}>
                     <span>
-                      <span className="block text-lg font-semibold tracking-[-0.02em] text-ink">
+                      <span className="block text-base font-semibold tracking-[-0.02em] text-ink">
                         {o.titulo}
                         {o.pendente && <Pendente>{o.pendente}</Pendente>}
                       </span>
-                      <span className="texto-justificado mt-1 block text-[0.95rem] text-muted">{o.descricao}</span>
+                      <span className="texto-justificado mt-1 block text-[0.875rem] text-muted">{o.descricao}</span>
                     </span>
                     <Preco valor={o.preco} prefixo={o.prefixo} acao="Quero" />
                   </WhatsAppLink>
@@ -79,7 +79,7 @@ function Preco({ valor, prefixo, acao }: { valor: string; prefixo?: string | nul
     <span className="flex items-center justify-between gap-6 max-sm:flex-col max-sm:gap-3 sm:justify-end">
       <span className="sm:text-right">
         {prefixo && <span className="block text-xs text-muted">{prefixo}</span>}
-        <span className="font-heading text-2xl font-bold tabular-nums tracking-[-0.03em] text-ink">{valor}</span>
+        <span className="font-heading text-xl font-bold tabular-nums tracking-[-0.03em] text-ink">{valor}</span>
       </span>
       <span className="inline-flex items-center gap-1 rounded-full border border-border px-3 py-1.5 text-sm font-medium text-ink transition group-hover:border-ink">
         {acao}

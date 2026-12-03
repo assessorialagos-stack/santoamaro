@@ -18,7 +18,7 @@ export function Avaliacoes() {
 
   return (
     <section id="avaliacoes" aria-labelledby="t-avaliacoes" className="bg-surface">
-      <div className="mx-auto max-w-6xl px-5 py-20 md:px-8 md:py-28">
+      <div className="mx-auto max-w-6xl px-5 py-14 md:px-8 md:py-20">
         <Cabeca id="t-avaliacoes" rotulo="Avaliações" titulo="O que dizem os clientes." />
 
         <div className={cn("mt-10 grid gap-4 md:mt-12", destaque && "lg:grid-cols-[0.9fr_1.1fr]")}>
@@ -78,7 +78,7 @@ function Depoimento({ avaliacao, className }: { avaliacao: Avaliacao; className?
       <blockquote
         className={cn(
           "leading-relaxed text-foreground",
-          curta ? "font-heading text-2xl font-semibold leading-snug tracking-[-0.02em] text-ink" : "texto-justificado text-[1.0625rem]"
+          curta ? "font-heading text-lg font-semibold leading-snug tracking-[-0.02em] text-ink" : "texto-justificado text-[0.95rem]"
         )}
       >
         {avaliacao.texto}

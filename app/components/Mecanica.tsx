@@ -8,7 +8,7 @@ import { WhatsAppLink } from "./ui/Botoes";
 export function Mecanica() {
   return (
     <section id="mecanica" aria-labelledby="t-mecanica" className="bg-surface">
-      <div className="mx-auto max-w-6xl px-5 py-20 md:px-8 md:py-28">
+      <div className="mx-auto max-w-6xl px-5 py-14 md:px-8 md:py-20">
         <Cabeca
           id="t-mecanica"
           rotulo="Mecânica rápida e revisão"
@@ -27,8 +27,8 @@ export function Mecanica() {
                   aria-label={`${s.titulo}: pedir orçamento pelo WhatsApp`}
                 >
                   <span>
-                    <span className="block text-lg font-semibold tracking-[-0.02em] text-ink">{s.titulo}</span>
-                    <span className="texto-justificado mt-1.5 block text-[0.95rem] leading-relaxed text-muted">{s.descricao}</span>
+                    <span className="block text-base font-semibold tracking-[-0.02em] text-ink">{s.titulo}</span>
+                    <span className="texto-justificado mt-1.5 block text-[0.875rem] leading-relaxed text-muted">{s.descricao}</span>
                   </span>
                   <span className="mt-0.5 grid h-9 w-9 shrink-0 place-items-center rounded-full border border-border text-muted transition group-hover:border-ink group-hover:bg-ink group-hover:text-white">
                     <ArrowUpRight className="h-4 w-4" aria-hidden="true" />

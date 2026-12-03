@@ -23,7 +23,7 @@ export function Perguntas({ itens }: { itens: Pergunta[] }) {
                 onClick={() => setAberta(ativa ? null : i)}
                 aria-expanded={ativa}
                 aria-controls={idResposta}
-                className="flex w-full items-center justify-between gap-6 py-5 text-left font-medium text-ink"
+                className="flex w-full items-center justify-between gap-6 py-4 text-left text-[0.95rem] font-medium text-ink"
               >
                 <span className="flex-1 max-sm:text-center">{item.pergunta}</span>
                 <Plus className={cn("h-4 w-4 shrink-0 text-muted transition-transform duration-300", ativa && "rotate-45")} aria-hidden="true" />
@@ -39,7 +39,7 @@ export function Perguntas({ itens }: { itens: Pergunta[] }) {
                   transition={{ duration: 0.25, ease: [0.16, 1, 0.3, 1] }}
                   className="overflow-hidden"
                 >
-                  <p className="texto-justificado max-w-2xl pb-6 text-[0.95rem] leading-relaxed text-muted">
+                  <p className="texto-justificado max-w-2xl pb-6 text-[0.875rem] leading-relaxed text-muted">
                     {item.resposta}
                     {item.pendente}
                   </p>

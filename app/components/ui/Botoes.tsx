@@ -6,7 +6,7 @@ import { WhatsAppIcon } from "./Icones";
 type Variante = "primario" | "secundario" | "claro";
 
 const base =
-  "inline-flex h-12 items-center justify-center gap-2 rounded-xl px-5 text-[0.95rem] font-semibold transition duration-200 active:scale-[0.98] sm:whitespace-nowrap";
+  "inline-flex h-12 items-center justify-center gap-2 rounded-xl px-5 text-[0.875rem] font-semibold transition duration-200 active:scale-[0.98] sm:whitespace-nowrap";
 
 const variantes: Record<Variante, string> = {
   primario: "bg-ink text-white hover:bg-ink-soft",

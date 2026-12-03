@@ -35,7 +35,7 @@ function PortaEmTraco() {
 export function MaquinaDeVidro() {
   return (
     <section id="maquina-de-vidro" aria-labelledby="t-vidro" className="bg-surface">
-      <div className="mx-auto grid max-w-6xl items-center gap-12 px-5 py-20 md:px-8 md:py-28 lg:grid-cols-[1.05fr_0.95fr] lg:gap-16">
+      <div className="mx-auto grid max-w-6xl items-center gap-12 px-5 py-14 md:px-8 md:py-20 lg:grid-cols-[1.05fr_0.95fr] lg:gap-16">
         <div>
           <Cabeca
             id="t-vidro"

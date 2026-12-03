@@ -10,20 +10,20 @@ const PROVAS = ["Sem hora marcada", "Orçamento antes do serviço", "Até 10x se
 export function Topo() {
   return (
     <section id="topo">
-      <div className="mx-auto max-w-6xl px-5 pb-16 pt-10 md:px-8 md:pb-24 md:pt-16">
+      <div className="mx-auto max-w-6xl px-5 pb-12 pt-8 md:px-8 md:pb-16 md:pt-12">
         <div className="grid gap-8 lg:grid-cols-[1.2fr_0.8fr] lg:items-end lg:gap-16">
           <div>
             <Rotulo>
               <MapPin className="h-3.5 w-3.5" aria-hidden="true" />
               {ENDERECO.bairro}, {ENDERECO.cidade}
             </Rotulo>
-            <h1 className="mt-6 text-[clamp(2.3rem,7vw,3.9rem)] font-bold leading-[1.04] tracking-[-0.035em] text-ink">
+            <h1 className="mt-6 text-[clamp(1.75rem,4vw,2.75rem)] font-bold leading-[1.04] tracking-[-0.035em] text-ink">
               Seu carro resolvido hoje: vidro, acessórios e mecânica.
             </h1>
           </div>
 
           <div>
-            <p className="texto-justificado text-[1.0625rem] leading-relaxed text-muted">
+            <p className="texto-justificado text-[0.95rem] leading-relaxed text-muted">
               Conserto de máquina de vidro elétrico, revisão, freios e suspensão. Chegue sem agendar e aprove o orçamento antes do
               serviço.
             </p>

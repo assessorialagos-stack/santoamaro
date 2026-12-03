@@ -25,10 +25,10 @@ export function OndeFica() {
   return (
     <>
       <section id="onde-fica" aria-labelledby="t-local" className="bg-surface">
-        <div className="mx-auto grid max-w-6xl gap-4 px-5 py-20 md:px-8 md:py-28 lg:grid-cols-2">
+        <div className="mx-auto grid max-w-6xl gap-4 px-5 py-14 md:px-8 md:py-20 lg:grid-cols-2">
           <div className="rounded-[24px] border border-border bg-white p-7 sm:p-10">
             <Rotulo>Onde fica</Rotulo>
-            <h2 id="t-local" className="mt-4 text-[clamp(1.6rem,3.6vw,2.1rem)] font-bold leading-[1.1] text-ink">
+            <h2 id="t-local" className="mt-4 text-[clamp(1.25rem,2.2vw,1.5rem)] font-bold leading-[1.1] text-ink">
               {ENDERECO.rua}
             </h2>
             <p className="mt-2 text-muted">
@@ -63,10 +63,10 @@ export function OndeFica() {
       </section>
 
       <section id="duvidas" aria-labelledby="t-duvidas">
-        <div className="mx-auto grid max-w-6xl gap-10 px-5 py-20 md:px-8 md:py-28 lg:grid-cols-[0.75fr_2fr] lg:gap-16">
+        <div className="mx-auto grid max-w-6xl gap-10 px-5 py-14 md:px-8 md:py-20 lg:grid-cols-[0.75fr_2fr] lg:gap-16">
           <div>
             <Rotulo>Dúvidas</Rotulo>
-            <h2 id="t-duvidas" className="mt-4 text-[clamp(1.75rem,4.5vw,2.4rem)] font-bold leading-[1.08] text-ink">
+            <h2 id="t-duvidas" className="mt-4 text-[clamp(1.35rem,2.4vw,1.75rem)] font-bold leading-[1.08] text-ink">
               Perguntas frequentes.
             </h2>
           </div>

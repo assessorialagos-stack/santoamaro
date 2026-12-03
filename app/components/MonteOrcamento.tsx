@@ -49,10 +49,10 @@ export function MonteOrcamento() {
     <section id="orcamento" aria-labelledby="t-orcamento" className="px-3 pb-3 sm:px-4 sm:pb-4">
       <div className="mx-auto grid max-w-6xl items-center gap-10 rounded-[32px] bg-ink px-6 py-14 text-white sm:px-10 md:py-20 lg:grid-cols-2 lg:gap-16 lg:px-14">
         <div>
-          <h2 id="t-orcamento" className="text-[clamp(1.9rem,5vw,2.9rem)] font-bold leading-[1.05]">
+          <h2 id="t-orcamento" className="text-[clamp(1.4rem,2.8vw,2rem)] font-bold leading-[1.05]">
             Monte sua mensagem e mande pelo WhatsApp.
           </h2>
-          <p className="texto-justificado mt-4 max-w-md text-[1.0625rem] leading-relaxed text-white/70">
+          <p className="texto-justificado mt-4 max-w-md text-[0.95rem] leading-relaxed text-white/70">
             Sem cadastro: a mensagem sai pronta, é só enviar. Ou venha direto: {HORARIO.longo.toLowerCase()}.
           </p>
         </div>

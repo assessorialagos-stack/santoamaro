@@ -16,10 +16,10 @@ const PASSOS = [
 export function ComoFunciona() {
   return (
     <section id="como-funciona" aria-labelledby="t-como" className="border-t border-border">
-      <div className="mx-auto grid max-w-6xl gap-10 px-5 py-16 md:px-8 md:py-24 lg:grid-cols-[0.75fr_2fr] lg:gap-16">
+      <div className="mx-auto grid max-w-6xl gap-10 px-5 py-12 md:px-8 md:py-16 lg:grid-cols-[0.75fr_2fr] lg:gap-16">
         <div>
           <Rotulo>Como funciona</Rotulo>
-          <h2 id="t-como" className="mt-4 text-[clamp(1.75rem,4.5vw,2.4rem)] font-bold leading-[1.08] text-ink">
+          <h2 id="t-como" className="mt-4 text-[clamp(1.35rem,2.4vw,1.75rem)] font-bold leading-[1.08] text-ink">
             Orçamento antes, serviço depois.
           </h2>
         </div>
@@ -30,8 +30,8 @@ export function ComoFunciona() {
                 <span className="grid h-8 w-8 max-sm:mx-auto place-items-center rounded-lg border border-border text-sm font-semibold text-azul">
                   {i + 1}
                 </span>
-                <h3 className="mt-4 text-lg font-semibold tracking-[-0.02em] text-ink">{passo.titulo}</h3>
-                <p className="texto-justificado mt-2 text-[0.95rem] leading-relaxed text-muted">{passo.texto}</p>
+                <h3 className="mt-4 text-base font-semibold tracking-[-0.02em] text-ink">{passo.titulo}</h3>
+                <p className="texto-justificado mt-2 text-[0.875rem] leading-relaxed text-muted">{passo.texto}</p>
               </Reveal>
             </li>
           ))}
