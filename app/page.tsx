@@ -47,7 +47,7 @@ export default function Home() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(dadosEstruturados) }} />
       <Cabecalho />
-      <main>
+      <main className="max-sm:text-center">
         <Topo />
         <ComoFunciona />
         <MaquinaDeVidro />

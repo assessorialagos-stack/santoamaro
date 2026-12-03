@@ -76,7 +76,7 @@ export function Promocoes() {
 
 function Preco({ valor, prefixo, acao }: { valor: string; prefixo?: string | null; acao: string }) {
   return (
-    <span className="flex items-center justify-between gap-6 sm:justify-end">
+    <span className="flex items-center justify-between gap-6 max-sm:flex-col max-sm:gap-3 sm:justify-end">
       <span className="sm:text-right">
         {prefixo && <span className="block text-xs text-muted">{prefixo}</span>}
         <span className="font-heading text-2xl font-bold tabular-nums tracking-[-0.03em] text-ink">{valor}</span>

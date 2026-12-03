@@ -25,7 +25,7 @@ export function Perguntas({ itens }: { itens: Pergunta[] }) {
                 aria-controls={idResposta}
                 className="flex w-full items-center justify-between gap-6 py-5 text-left font-medium text-ink"
               >
-                {item.pergunta}
+                <span className="flex-1 max-sm:text-center">{item.pergunta}</span>
                 <Plus className={cn("h-4 w-4 shrink-0 text-muted transition-transform duration-300", ativa && "rotate-45")} aria-hidden="true" />
               </button>
             </h3>

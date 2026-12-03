@@ -63,12 +63,14 @@
 }
 
 @layer utilities {
-  /* Texto corrido alinhado nas duas margens. A hifenização evita buracos entre as palavras. */
+  /* Texto corrido: centralizado no celular, alinhado nas duas margens a partir de 640px. */
   .texto-justificado {
-    text-align: justify;
-    -webkit-hyphens: auto;
-    hyphens: auto;
-    hyphenate-limit-chars: 6 3 3;
+    @media (width >= 40rem) {
+      text-align: justify;
+      -webkit-hyphens: auto;
+      hyphens: auto;
+      hyphenate-limit-chars: 6 3 3;
+    }
   }
   /* Marca-texto amarelo atrás de uma palavra */
   .marca-texto {

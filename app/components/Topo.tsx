@@ -48,11 +48,11 @@ export function Topo() {
               className="aspect-[4/3] w-full object-cover object-[42%_50%] sm:aspect-auto"
             />
           </div>
-          <figcaption className="mt-4 flex flex-col gap-3 text-sm text-muted md:flex-row md:items-center md:justify-between">
+          <figcaption className="mt-4 flex flex-col gap-3 text-sm text-muted max-sm:items-center md:flex-row md:items-center md:justify-between">
             <span>
               <span className="font-medium text-ink">{ENDERECO.rua}</span> · 27 anos no mesmo endereço
             </span>
-            <ul className="flex flex-wrap gap-x-5 gap-y-2">
+            <ul className="flex flex-wrap gap-x-5 gap-y-2 max-sm:justify-center">
               {PROVAS.map((p) => (
                 <li key={p} className="flex items-center gap-1.5">
                   <Check className="h-4 w-4 text-azul" strokeWidth={2.5} aria-hidden="true" />

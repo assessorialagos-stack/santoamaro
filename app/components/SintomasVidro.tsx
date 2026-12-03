@@ -21,7 +21,7 @@ export function SintomasVidro() {
   return (
     <div className="mt-8">
       <fieldset>
-        <legend className="text-sm font-medium text-foreground">O que está acontecendo com o vidro?</legend>
+        <legend className="text-sm max-sm:w-full font-medium text-foreground">O que está acontecendo com o vidro?</legend>
         <div className="mt-3 grid grid-cols-2 gap-2 sm:grid-cols-3">
           {SINTOMAS_VIDRO.map((s) => {
             const ativo = sintoma === s.id;
@@ -29,7 +29,7 @@ export function SintomasVidro() {
               <label
                 key={s.id}
                 className={cn(
-                  "flex cursor-pointer select-none items-center rounded-xl border bg-white px-4 py-3 text-sm transition",
+                  "flex cursor-pointer select-none items-center max-sm:justify-center rounded-xl border bg-white px-4 py-3 text-sm transition",
                   "has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-offset-2 has-[:focus-visible]:outline-azul",
                   ativo ? "border-ink font-semibold text-ink ring-1 ring-ink" : "border-border text-foreground hover:border-border-strong"
                 )}

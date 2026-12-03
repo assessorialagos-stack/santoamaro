@@ -23,7 +23,7 @@ export function Mecanica() {
                 <WhatsAppLink
                   servico={s.servico}
                   posicao="mecanica"
-                  className="group flex h-full items-start justify-between gap-6 p-6 transition hover:bg-surface sm:p-7"
+                  className="group flex h-full items-start justify-between gap-6 p-6 max-sm:flex-col max-sm:items-center max-sm:gap-4 transition hover:bg-surface sm:p-7"
                   aria-label={`${s.titulo}: pedir orçamento pelo WhatsApp`}
                 >
                   <span>

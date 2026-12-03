@@ -27,7 +27,7 @@ export function ComoFunciona() {
           {PASSOS.map((passo, i) => (
             <li key={passo.titulo}>
               <Reveal delay={i * 0.06}>
-                <span className="grid h-8 w-8 place-items-center rounded-lg border border-border text-sm font-semibold text-azul">
+                <span className="grid h-8 w-8 max-sm:mx-auto place-items-center rounded-lg border border-border text-sm font-semibold text-azul">
                   {i + 1}
                 </span>
                 <h3 className="mt-4 text-lg font-semibold tracking-[-0.02em] text-ink">{passo.titulo}</h3>

@@ -57,7 +57,7 @@ export function MonteOrcamento() {
           </p>
         </div>
 
-        <div className="rounded-[24px] bg-white p-5 text-foreground sm:p-7">
+        <div className="rounded-[24px] bg-white p-5 text-left text-foreground sm:p-7">
           <label htmlFor={`${id}-servico`} className="text-sm font-medium">
             Serviço
           </label>

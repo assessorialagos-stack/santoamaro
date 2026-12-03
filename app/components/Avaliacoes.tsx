@@ -57,7 +57,7 @@ function Depoimento({ avaliacao, className }: { avaliacao: Avaliacao; className?
   const curta = avaliacao.texto.length < 60;
   return (
     <figure className={cn("flex h-full flex-col gap-4 p-6 sm:p-7", className)}>
-      <figcaption className="flex items-center gap-3">
+      <figcaption className="flex items-center gap-3 max-sm:flex-col max-sm:gap-2">
         {avaliacao.avatar ? (
           <Image src={avaliacao.avatar} alt="" width={40} height={40} className="h-10 w-10 rounded-full object-cover" />
         ) : (
@@ -70,7 +70,7 @@ function Depoimento({ avaliacao, className }: { avaliacao: Avaliacao; className?
           <span className="block text-xs text-muted">{avaliacao.data}</span>
         </span>
       </figcaption>
-      <span className="flex gap-0.5 text-amarelo" role="img" aria-label={`${avaliacao.estrelas} de 5 estrelas`}>
+      <span className="flex gap-0.5 text-amarelo max-sm:justify-center" role="img" aria-label={`${avaliacao.estrelas} de 5 estrelas`}>
         {Array.from({ length: avaliacao.estrelas }, (_, i) => (
           <Star key={i} className="h-4 w-4 fill-current" aria-hidden="true" />
         ))}
