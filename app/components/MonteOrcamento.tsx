@@ -52,7 +52,7 @@ export function MonteOrcamento() {
           <h2 id="t-orcamento" className="text-[clamp(1.9rem,5vw,2.9rem)] font-bold leading-[1.05]">
             Monte sua mensagem e mande pelo WhatsApp.
           </h2>
-          <p className="mt-4 max-w-md text-[1.0625rem] leading-relaxed text-white/70">
+          <p className="texto-justificado mt-4 max-w-md text-[1.0625rem] leading-relaxed text-white/70">
             Sem cadastro: a mensagem sai pronta, é só enviar. Ou venha direto: {HORARIO.longo.toLowerCase()}.
           </p>
         </div>

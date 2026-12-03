@@ -34,7 +34,7 @@ export function Cabeca({
       <h2 id={id} className="mt-4 text-[clamp(1.9rem,5.2vw,2.9rem)] font-bold leading-[1.05] text-ink">
         {titulo}
       </h2>
-      {texto && <div className="mt-4 text-[1.0625rem] leading-relaxed text-muted">{texto}</div>}
+      {texto && <div className="texto-justificado mt-4 text-[1.0625rem] leading-relaxed text-muted">{texto}</div>}
     </div>
   );
 }

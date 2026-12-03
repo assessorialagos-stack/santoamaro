@@ -31,7 +31,7 @@ export function ComoFunciona() {
                   {i + 1}
                 </span>
                 <h3 className="mt-4 text-lg font-semibold tracking-[-0.02em] text-ink">{passo.titulo}</h3>
-                <p className="mt-2 text-[0.95rem] leading-relaxed text-muted">{passo.texto}</p>
+                <p className="texto-justificado mt-2 text-[0.95rem] leading-relaxed text-muted">{passo.texto}</p>
               </Reveal>
             </li>
           ))}

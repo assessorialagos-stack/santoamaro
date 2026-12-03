@@ -39,7 +39,7 @@ export function Perguntas({ itens }: { itens: Pergunta[] }) {
                   transition={{ duration: 0.25, ease: [0.16, 1, 0.3, 1] }}
                   className="overflow-hidden"
                 >
-                  <p className="max-w-2xl pb-6 text-[0.95rem] leading-relaxed text-muted">
+                  <p className="texto-justificado max-w-2xl pb-6 text-[0.95rem] leading-relaxed text-muted">
                     {item.resposta}
                     {item.pendente}
                   </p>

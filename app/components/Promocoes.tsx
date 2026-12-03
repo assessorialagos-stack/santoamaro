@@ -43,7 +43,7 @@ export function Promocoes() {
                       Check-up gratuito antes de viajar
                       {CHECKUP.pendente && <Pendente>{CHECKUP.pendente}</Pendente>}
                     </span>
-                    <span className="mt-1 block text-[0.95rem] leading-relaxed text-muted">
+                    <span className="texto-justificado mt-1 block text-[0.95rem] leading-relaxed text-muted">
                       Verificamos {CHECKUP.itens.join(", ").toLowerCase().replace(/, ([^,]*)$/, " e $1")}. O resultado chega no seu
                       WhatsApp, com foto e orçamento, e você só paga o que aprovar. Agendamento pelo WhatsApp.
                     </span>
@@ -61,7 +61,7 @@ export function Promocoes() {
                         {o.titulo}
                         {o.pendente && <Pendente>{o.pendente}</Pendente>}
                       </span>
-                      <span className="mt-1 block text-[0.95rem] text-muted">{o.descricao}</span>
+                      <span className="texto-justificado mt-1 block text-[0.95rem] text-muted">{o.descricao}</span>
                     </span>
                     <Preco valor={o.preco} prefixo={o.prefixo} acao="Quero" />
                   </WhatsAppLink>

@@ -78,7 +78,7 @@ function Depoimento({ avaliacao, className }: { avaliacao: Avaliacao; className?
       <blockquote
         className={cn(
           "leading-relaxed text-foreground",
-          curta ? "font-heading text-2xl font-semibold leading-snug tracking-[-0.02em] text-ink" : "text-[1.0625rem]"
+          curta ? "font-heading text-2xl font-semibold leading-snug tracking-[-0.02em] text-ink" : "texto-justificado text-[1.0625rem]"
         )}
       >
         {avaliacao.texto}

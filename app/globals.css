@@ -63,6 +63,13 @@
 }
 
 @layer utilities {
+  /* Texto corrido alinhado nas duas margens. A hifenização evita buracos entre as palavras. */
+  .texto-justificado {
+    text-align: justify;
+    -webkit-hyphens: auto;
+    hyphens: auto;
+    hyphenate-limit-chars: 6 3 3;
+  }
   /* Marca-texto amarelo atrás de uma palavra */
   .marca-texto {
     background-image: linear-gradient(transparent 60%, rgb(248 200 26 / 0.6) 60%, rgb(248 200 26 / 0.6) 90%, transparent 90%);

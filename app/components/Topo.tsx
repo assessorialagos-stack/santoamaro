@@ -23,7 +23,7 @@ export function Topo() {
           </div>
 
           <div>
-            <p className="text-[1.0625rem] leading-relaxed text-muted">
+            <p className="texto-justificado text-[1.0625rem] leading-relaxed text-muted">
               Conserto de máquina de vidro elétrico, revisão, freios e suspensão. Chegue sem agendar e aprove o orçamento antes do
               serviço.
             </p>

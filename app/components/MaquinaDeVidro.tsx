@@ -57,7 +57,7 @@ export function MaquinaDeVidro() {
         <Reveal>
           <figure className="rounded-[28px] border border-border bg-white p-6 sm:p-10">
             <PortaEmTraco />
-            <figcaption className="mt-6 border-t border-border pt-5 text-sm leading-relaxed text-muted">
+            <figcaption className="texto-justificado mt-6 border-t border-border pt-5 text-sm leading-relaxed text-muted">
               Dica: mande um vídeo curto do vidro pelo WhatsApp. Ajuda a equipe a adiantar o orçamento.
             </figcaption>
           </figure>

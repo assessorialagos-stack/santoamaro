@@ -19,7 +19,7 @@ export default function Privacidade() {
           </Link>
         </div>
       </header>
-      <main className="mx-auto max-w-3xl px-5 py-12 text-[1.0625rem] leading-relaxed text-muted [&_h2]:mb-2 [&_h2]:mt-9 [&_h2]:text-2xl [&_h2]:font-bold [&_h2]:text-ink [&_p]:mb-3">
+      <main className="mx-auto max-w-3xl px-5 py-12 text-[1.0625rem] leading-relaxed text-muted [&_h2]:mb-2 [&_h2]:mt-9 [&_h2]:text-2xl [&_h2]:font-bold [&_h2]:text-ink [&_p]:mb-3 [&_p]:text-justify [&_p]:hyphens-auto">
         <h1 className="text-4xl font-extrabold text-ink">Política de privacidade</h1>
         <p className="mt-2">Atualizada em 1º de dezembro de 2026.</p>
 
